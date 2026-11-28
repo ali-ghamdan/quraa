@@ -26,10 +26,10 @@
 
 ## التثبيت
 
-استنسخ المستودع وثبّت الاعتماديات واربط الأمر عالميًا (استبدل `<username>` باسم الحساب أو رابط المستودع):
+استنسخ المستودع وثبّت الاعتماديات واربط الأمر:
 
 ```bash
-git clone https://github.com/<username>/quraa.git
+git clone https://github.com/ali-ghamdan/quraa.git
 cd quraa
 bun install
 bun link
