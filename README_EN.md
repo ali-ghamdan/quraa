@@ -26,10 +26,10 @@ Terminal and CLI Quran radio player built with **Bun**, **OpenTUI** (`@opentui/s
 
 ## Installation
 
-Clone the repository, install dependencies, and link globally (replace `<username>` with the repository owner):
+Clone the repository, install dependencies, and link globally:
 
 ```bash
-git clone https://github.com/<username>/quraa.git
+git clone https://github.com/ali-ghamdan/quraa.git
 cd quraa
 bun install
 bun link
